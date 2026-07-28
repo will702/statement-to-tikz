@@ -1,0 +1,1 @@
+In triangle ABC, AB = AC, and D is the midpoint of BC. Draw the median AD.

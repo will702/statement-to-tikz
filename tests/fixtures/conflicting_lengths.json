@@ -1,0 +1,19 @@
+{
+  "statement": "Conflicting: AB = 1 and AB = 2.",
+  "points": [
+    {"name": "A", "hint": [0, 0]},
+    {"name": "B", "hint": [1, 0]}
+  ],
+  "segments": [
+    {"a": "A", "b": "B", "draw": true}
+  ],
+  "lines": [],
+  "circles": [],
+  "angle_marks": [],
+  "labels": [],
+  "constraints": [
+    {"type": "length", "a": "A", "b": "B", "value": 1.0},
+    {"type": "length", "a": "A", "b": "B", "value": 2.0}
+  ],
+  "expected_mode": "schematic"
+}

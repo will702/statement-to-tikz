@@ -1,0 +1,35 @@
+{
+  "statement": "Triangle ABC with circumcenter O and circumcircle through A, B, C.",
+  "points": [
+    {"name": "A", "hint": [0, 0]},
+    {"name": "B", "hint": [2, 0]},
+    {"name": "C", "hint": [0.5, 1.5]},
+    {"name": "O", "hint": [1, 0.5]}
+  ],
+  "segments": [
+    {"a": "A", "b": "B", "draw": true},
+    {"a": "B", "b": "C", "draw": true},
+    {"a": "C", "b": "A", "draw": true},
+    {"a": "O", "b": "A", "draw": true}
+  ],
+  "lines": [],
+  "circles": [
+    {
+      "id": "omega",
+      "center": "O",
+      "radius": null,
+      "through": ["A", "B", "C"],
+      "draw": true
+    }
+  ],
+  "angle_marks": [],
+  "labels": [],
+  "constraints": [
+    {"type": "equal_length", "a1": "O", "a2": "A", "b1": "O", "b2": "B"},
+    {"type": "equal_length", "a1": "O", "a2": "B", "b1": "O", "b2": "C"},
+    {"type": "length", "a": "A", "b": "B", "value": 2.0},
+    {"type": "length", "a": "A", "b": "C", "value": 1.8},
+    {"type": "length", "a": "B", "b": "C", "value": 2.2}
+  ],
+  "expected_mode": "exact"
+}

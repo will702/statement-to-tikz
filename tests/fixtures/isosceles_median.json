@@ -1,0 +1,26 @@
+{
+  "statement": "In triangle ABC, AB = AC, and D is the midpoint of BC. Draw median AD.",
+  "points": [
+    {"name": "A", "hint": [0, 1.2]},
+    {"name": "B", "hint": [-1, 0]},
+    {"name": "C", "hint": [1, 0]},
+    {"name": "D"}
+  ],
+  "segments": [
+    {"a": "A", "b": "B", "draw": true},
+    {"a": "B", "b": "C", "draw": true},
+    {"a": "C", "b": "A", "draw": true},
+    {"a": "A", "b": "D", "draw": true}
+  ],
+  "lines": [],
+  "circles": [],
+  "angle_marks": [],
+  "labels": [],
+  "constraints": [
+    {"type": "equal_length", "a1": "A", "a2": "B", "b1": "A", "b2": "C"},
+    {"type": "midpoint", "point": "D", "a": "B", "b": "C"},
+    {"type": "length", "a": "B", "b": "C", "value": 2.0},
+    {"type": "length", "a": "A", "b": "B", "value": 1.5}
+  ],
+  "expected_mode": "exact"
+}

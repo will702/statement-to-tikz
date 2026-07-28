@@ -1,0 +1,29 @@
+{
+  "statement": "Right triangle ABC with right angle at C, altitude from C to AB meeting at D.",
+  "points": [
+    {"name": "A", "hint": [0, 0]},
+    {"name": "B", "hint": [4, 0]},
+    {"name": "C", "hint": [0, 3]},
+    {"name": "D", "hint": [1, 1]}
+  ],
+  "segments": [
+    {"a": "A", "b": "B", "draw": true},
+    {"a": "B", "b": "C", "draw": true},
+    {"a": "C", "b": "A", "draw": true},
+    {"a": "C", "b": "D", "draw": true}
+  ],
+  "lines": [],
+  "circles": [],
+  "angle_marks": [
+    {"vertex": "C", "a": "A", "b": "B", "right_angle": true, "label": null}
+  ],
+  "labels": [],
+  "constraints": [
+    {"type": "perpendicular", "a1": "C", "a2": "A", "b1": "C", "b2": "B"},
+    {"type": "perpendicular", "a1": "C", "a2": "D", "b1": "A", "b2": "B"},
+    {"type": "on_line", "point": "D", "a": "A", "b": "B"},
+    {"type": "length", "a": "A", "b": "C", "value": 3.0},
+    {"type": "length", "a": "B", "b": "C", "value": 4.0}
+  ],
+  "expected_mode": "exact"
+}
